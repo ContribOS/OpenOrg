@@ -1,35 +1,56 @@
+import Link from "next/link";
 
-import Link from "next/dist/client/link";
-import React from "react";
-
-const Navbar = () => {
+export default function Navbar() {
   return (
-    <nav className="mx-auto flex h-12 w-full max-w-6xl items-center justify-between gap-2 border-2 border-black bg-white py-7 px-6 shadow-[4px_4px_0px_#000]">
-      <Link href="/" className="flex items-center">
-        <span className="text-4xl font-jersey tracking-tight text-black">
-          OpenOrg
-        </span>
-      </Link>
+    <header className="w-full flex justify-center items-start select-none">
+      <svg className="h-14 w-8 fill-black shrink-0 hidden md:block" viewBox="0 0 32 56">
+        <path d="M0 0 C16 0 16 56 32 56 L32 0 Z" />
+      </svg>
 
-      <div className="hidden items-center gap-8 text-sm font-bold text-gray-700 md:flex">
-        <a href="#organizations" className="transition-colors hover:text-violet-600">
-          Organizations
-        </a>
-        <a href="#about" className="transition-colors hover:text-violet-600">
-          About
-        </a>
-      </div>
+      <nav className="h-14 bg-black px-6 flex items-center justify-between gap-6 sm:gap-8 rounded-b-2xl md:rounded-none">
+        
+        <Link href="/" className="flex items-center group">
+          <span className="font-jersey text-2xl text-white tracking-wide">
+            OpenOrg
+          </span>
+        </Link>
 
-      <a
-        href="https://github.com"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="border-2 border-black bg-violet-600 px-4 py-2 text-sm font-black text-white shadow-[3px_3px_0px_#000] transition-all hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none"
-      >
-        GitHub
-      </a>
-    </nav>
+        <div className="flex items-center gap-4 sm:gap-6 text-sm text-zinc-300">
+          <Link href="/" className="flex items-center gap-1.5 hover:text-white transition-colors">
+            <span>Home</span>
+          </Link>
+          <Link href="#about" className="flex items-center gap-1.5 hover:text-white transition-colors">
+            <span>About</span>
+          </Link>
+          <Link href="#events" className="hidden sm:flex items-center gap-1.5 hover:text-white transition-colors">
+            <span>Events</span>
+          </Link>
+          <Link href="#sponsors" className="hidden md:flex items-center gap-1.5 hover:text-white transition-colors">
+            <span>Sponsors</span>
+          </Link>
+          <Link href="#pricing" className="hidden sm:flex items-center gap-1.5 hover:text-white transition-colors">
+            <span>Pricing</span>
+          </Link>
+        </div>
+
+        <div className="flex items-center text-sm text-zinc-300">
+          <div className="hidden sm:block h-4 w-px bg-white/20" />
+
+          <Link href="/login" className="hidden xs:inline hover:text-white transition-colors">
+            Log in
+          </Link>
+          <Link
+            href="/signup"
+            className="bg-white text-black font-semibold text-xs sm:text-sm px-4 py-1.5 rounded-full hover:bg-zinc-200 transition-colors shadow-sm"
+          >
+            Sign up
+          </Link>
+        </div>
+      </nav>
+
+      <svg className="h-14 w-8 fill-black shrink-0 -scale-x-100 hidden md:block" viewBox="0 0 32 56">
+        <path d="M0 0 C16 0 16 56 32 56 L32 0 Z" />
+      </svg>
+    </header>
   );
-};
-
-export default Navbar;
+}

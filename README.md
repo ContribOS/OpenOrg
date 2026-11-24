@@ -1,38 +1,95 @@
-
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+ █▀█ █▀█ █▀▀ █▄░█ █▀█ █▀█ █▀▀
+ █▄█ █▀▀ █▄▄ █░▀█ █▄█ █▀▄ █▄█
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+> **`[ INSERT COIN TO CONTRIBUTE ]`**  
+> *The open-source cheat code. Stop starring dead repos — start shipping.*
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+┌────────────────────────────────────────────────────────────────┐
+│  STATUS     : PRE-ALPHA // LEVEL 1 UNDER CONSTRUCTION          │
+│  OBJECTIVE  : DIRECTORY OF ALL VERIFIED OPEN SOURCE ORGS       │
+│  ECOSYSTEMS : GSOC 2026 • LFX MENTORSHIPS • COMMUNITY BOUNTIES │
+│  DIFFICULTY : NOVICE → CRACKED CONTRIBUTOR                     │
+└────────────────────────────────────────────────────────────────┘
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## // THE LORE
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Corporate roadmaps are cooked. Maintainers leave PRs on read. Millions of repos sit abandoned.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**OpenOrg** is the arcade terminal for open-source contributors:
+- `[+]` **High Signal** — Only active organizations with responsive triage teams.
+- `[+]` **Funded Bounties** — Dollar-backed issues paid directly on merge.
+- `[+]` **Mentorship Archives** — Direct tracking for Google Summer of Code (GSoC) & Linux Foundation (LFX).
+- `[+]` **Zero Yap** — No login walls. No corporate fluff. Just straight code.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## // HOW TO PLAY (LOCAL RUN)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 1. Equip dependencies
+Ensure you have Node.js 20+ and `pnpm` ready in your terminal inventory:
 
+```bash
+pnpm install
+```
+
+### 2. Boot up the cartridge
+Launch the local arcade development server:
+
+```bash
+pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## // INVENTORY (TECH STACK)
+
+| Slot | Component | Detail |
+| :--- | :--- | :--- |
+| **Engine** | Next.js 16 | App Router + Turbopack |
+| **Styling** | Tailwind CSS v4 | Retro pixel grid + Glassmorphism |
+| **Typeface** | `@fontsource/jersey-10` | 8-bit retro gaming typography |
+| **Typography** | Inter | High-legibility editorial text |
+| **Icons** | Lucide React | Minimalist line icons |
+| **Package** | pnpm 12.5.1 | Fast, disk space efficient package manager |
+
+---
+
+## // QUEST LOG (ROADMAP)
+
+- [x] **Level 1** : 1-dvh Pixelated Hero & Scooped Notch Navbar
+- [x] **Level 2** : Japanese/Editorial Typography & Ink-brush Controls
+- [ ] **Level 3** : GSoC & LFX Live Organization Directory
+- [ ] **Level 4** : Real-Time Bounty Radar & Issue Filter Engine
+- [ ] **Level 5** : Contributor Profiles & Proof-of-Merge Aura Scores
+
+---
+
+## // DEFAULT CONTROLS
+
+```
+[ UP / DOWN ]  - Browse active organizations
+[ SPACE ]      - Claim issue / bounty
+[ ENTER ]      - Push to main (legally)
+[ ESC ]        - Exit corporate zoom call
+```
+
+---
+
+<div align="center">
+
+```
+   ▲
+  ▲ ▲  Crafted for builders by ContribOS • 100% Open Source
+```
+
+</div>

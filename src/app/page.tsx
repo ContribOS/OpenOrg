@@ -9,11 +9,11 @@ export default function Page() {
       
       <Navbar />
 
-      <main className="flex-1 flex flex-col items-center justify-center px-4 md:px-6">
+      <main className="flex-1 w-full flex flex-col min-h-0 overflow-hidden">
         <Home />
       </main>
 
-      <footer className="text-center text-xs font-mono text-white/75 py-2">
+      <footer className="text-center text-xs font-mono text-white/75 py-1.5 shrink-0">
         OpenOrg • All Open Source Organizations Here • ContribOS
       </footer>
     </div>

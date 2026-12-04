@@ -2,12 +2,12 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <header className="w-full flex justify-center items-start select-none">
-      <svg className="h-14 w-8 fill-black shrink-0 hidden md:block" viewBox="0 0 32 56">
+    <header className="fixed top-0 left-0 right-0 z-50 w-full flex justify-center items-start select-none pointer-events-none">
+      <svg className="h-14 w-8 fill-black shrink-0 hidden md:block pointer-events-auto" viewBox="0 0 32 56">
         <path d="M0 0 C16 0 16 56 32 56 L32 0 Z" />
       </svg>
 
-      <nav className="h-14 bg-black px-6 flex items-center justify-between gap-6 sm:gap-8 rounded-b-2xl md:rounded-none">
+      <nav className="h-14 bg-black px-6 flex items-center justify-between gap-6 sm:gap-8 rounded-b-2xl md:rounded-none pointer-events-auto">
         
         <Link href="/" className="flex items-center group">
           <span className="font-jersey text-2xl text-white tracking-wide">
@@ -48,7 +48,7 @@ export default function Navbar() {
         </div>
       </nav>
 
-      <svg className="h-14 w-8 fill-black shrink-0 -scale-x-100 hidden md:block" viewBox="0 0 32 56">
+      <svg className="h-14 w-8 fill-black shrink-0 -scale-x-100 hidden md:block pointer-events-auto" viewBox="0 0 32 56">
         <path d="M0 0 C16 0 16 56 32 56 L32 0 Z" />
       </svg>
     </header>

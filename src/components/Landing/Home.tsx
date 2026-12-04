@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 
 const Home = () => {
   return (
-    <div className="relative flex flex-col justify-between min-h-dvh w-full p-6 sm:p-10 md:p-14 max-w-[1600px] mx-auto select-none overflow-hidden">
+    <div className="relative flex flex-col justify-between min-h-dvh w-full px-6 pt-20 sm:px-10 sm:pt-24 md:px-14 md:pt-24 max-w-[1600px] mx-auto select-none overflow-hidden">
 
       <Image
         src="/Background.png"
@@ -12,8 +12,8 @@ const Home = () => {
         priority
         className="object-cover pixel-image -z-20"
       />
-      <div className="flex-1 w-full flex justify-between gap-20">
-        <div className="h-full flex flex-col justify-between">
+      <div className="flex-1 w-full flex justify-between gap-6 sm:gap-10 md:gap-14">
+        <div className="flex flex-col gap-5">
           <div className="flex flex-col items-start text-left gap-4 sm:gap-5 pt-2">
 
             <div className="flex items-center">

@@ -12,8 +12,8 @@ const Home = () => {
         priority
         className="object-cover pixel-image -z-20"
       />
-      <div className="flex-1 w-full flex justify-between gap-6 sm:gap-10 md:gap-14">
-        <div className="flex flex-col gap-5">
+      <div className="flex-1 w-full flex items-center justify-between gap-6 sm:gap-10 md:gap-14">
+        <div className="flex flex-col justify-between gap-5 lg:min-h-132">
           <div className="flex flex-col items-start text-left gap-4 sm:gap-5 pt-2">
 
             <div className="flex items-center">
@@ -90,7 +90,7 @@ const Home = () => {
                     THOUGHT // IMPACT
                   </span>
                 </div>
-                <p className="text-sm text-black">
+                <p className="text-sm text-black leading-relaxed">
                   Shadows turn to pull requests,<br />
                   Within every line drawn —<br />
                   Whispering craft into the void.
@@ -115,7 +115,7 @@ const Home = () => {
             </div>
           </div>
 
-          <div className="flex flex-col gap-3 p-5 my-auto">
+          <div className="flex flex-col gap-2.5 p-4 my-auto">
             <div className="p-3 bg-zinc-900 border-2 border-zinc-700">
               <div className="flex items-center gap-2.5 mb-1.5">
                 <div className="w-7 h-7 bg-black border border-zinc-700 flex items-center justify-center shrink-0">

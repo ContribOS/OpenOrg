@@ -7,7 +7,7 @@ export default function Navbar() {
         <path d="M0 0 C16 0 16 56 32 56 L32 0 Z" />
       </svg>
 
-      <nav className="h-14 bg-black px-6 flex items-center justify-between gap-6 sm:gap-8 rounded-b-2xl md:rounded-none pointer-events-auto">
+      <nav className="h-14 bg-black border-b-2 border-b-white/20 px-6 flex items-center justify-between gap-6 sm:gap-8 rounded-b-2xl md:rounded-none pointer-events-auto">
         
         <Link href="/" className="flex items-center group">
           <span className="font-jersey text-2xl text-white tracking-wide">

@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 
 const Home = () => {
   return (
-    <div className="flex flex-col justify-between h-full w-full p-6 sm:p-10 md:p-14 max-w-[1600px] mx-auto select-none overflow-hidden">
+    <div className="relative flex flex-col justify-between min-h-dvh w-full p-6 sm:p-10 md:p-14 max-w-[1600px] mx-auto select-none overflow-hidden">
 
       <Image
         src="/Background.png"
@@ -12,7 +12,7 @@ const Home = () => {
         priority
         className="object-cover pixel-image -z-20"
       />
-      <div className="h-full w-full flex justify-between gap-20">
+      <div className="flex-1 w-full flex justify-between gap-20">
         <div className="h-full flex flex-col justify-between">
           <div className="flex flex-col items-start text-left gap-4 sm:gap-5 pt-2">
 
@@ -99,12 +99,16 @@ const Home = () => {
             </div>
           </div>
         </div>  
-        <div className="hidden h-full w-[30vw] lg:flex flex-col justify-between bg-black">
+        <div className="hidden h-132 w-[30vw] lg:flex flex-col justify-between bg-black text-white p-6">
           <div className="flex flex-col gap-3 pt-6">
             HIII
           </div>
         </div>  
       </div>
+
+      <footer className="text-center text-xs font-mono text-white/75 py-1.5 shrink-0">
+        OpenOrg • All Open Source Organizations Here • ContribOS
+      </footer>
     </div>
   );
 };
